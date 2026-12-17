@@ -6,7 +6,7 @@ Transformo dados comerciais e operacionais em indicadores, análises e ferrament
 
 Minha atuação profissional conecta a rotina de vendas à inteligência comercial: acompanhamento de metas, desempenho de representantes, faturamento, carteira de pedidos, cobertura, mix, devoluções e produtividade. Desenvolvo dashboards, automatizações e bases consolidadas para tornar a informação mais confiável e acessível.
 
-Estou direcionando minha carreira para oportunidades remotas em **Business Intelligence, Data Analytics e Inteligência Comercial**, com formação em Gestão de TI e Desenvolvimento de Software.
+Estou direcionando minha carreira para oportunidades remotas em **Business Intelligence, Data Analytics e Inteligência Comercial**, enquanto curso Gestão de TI e Desenvolvimento de Software.
 
 ## Competências
 
