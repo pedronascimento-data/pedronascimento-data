@@ -36,11 +36,20 @@ Projeto integrador de gestão de estoque e vendas. A etapa de banco MySQL possui
 
 **Status:** banco relacional implementado; camada de aplicação Java planejada.
 
+### [Dashboard Comercial — Power BI](https://github.com/pedronascimento-data/dashboard-comercial-powerbi) — mini-case de indicadores
+
+Base mensal fictícia, nove medidas DAX e script Python de reconciliação de meta, faturamento líquido, atingimento e ticket médio.
+
+**Status:** dados, medidas e conferência disponíveis; montagem visual no Power BI Desktop pendente.
+
+## Case profissional
+
+[Casa Marques — Inteligência Comercial (PBIP)](https://github.com/pedronascimento-data/casa-marques-bi-v5) — Projeto corporativo de BI com modelo semântico, medidas DAX, Power Query e automação complementar em VBA. O relatório exige acesso autorizado à fonte de dados, que não integra a base pública do projeto; não há demonstração interativa pública.
+
 ## Formação prática complementar
 
 - [Atividades Java — NetBeans](https://github.com/pedronascimento-data/atividades-java-netbeans): sete projetos acadêmicos de orientação a objetos, regras de negócio, interfaces Swing e testes.
 - [UX/UI — SENAC](https://github.com/pedronascimento-data/pedronascimento-data/tree/main/senac/ux-ui): pesquisa, wireframes e protótipos de interface.
-- [Dashboard Comercial — Power BI](https://github.com/pedronascimento-data/dashboard-comercial-powerbi): projeto demonstrativo em evolução.
 
 ## Contato
 
@@ -50,4 +59,4 @@ Disponível para conversar sobre oportunidades remotas e projetos de dados, BI e
 
 ---
 
-Os cases públicos utilizam dados de estudo ou sintéticos; rotinas e informações internas de empresas não integram esta vitrine.
+Os cases educacionais utilizam dados fictícios ou de estudo. O projeto corporativo depende de uma fonte autorizada; não confunda arquivos de definição do relatório com acesso aos dados de produção.
