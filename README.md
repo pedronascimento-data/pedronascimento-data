@@ -1,59 +1,53 @@
 # Pedro Nascimento
 
-**Dados & Business Intelligence | SQL • Power BI • MySQL • Python | Sistemas & Java**
+**Analista de BI e Inteligência Comercial | Power BI • SQL • DAX • Excel VBA**
 
-Estudante de **Gestão de Tecnologia da Informação** e **Desenvolvimento de Software**, construindo um portfólio voltado à transformação de necessidades de negócio em soluções de dados, relatórios e sistemas.
+Transformo dados comerciais e operacionais em indicadores, análises e ferramentas para apoiar decisões de negócio.
 
-Meu foco principal está em **Análise de Dados e BI**, com base complementar em **banco de dados, desenvolvimento de software e operações de TI**.
+Minha atuação profissional conecta a rotina de vendas à inteligência comercial: acompanhamento de metas, desempenho de representantes, faturamento, carteira de pedidos, cobertura, mix, devoluções e produtividade. Desenvolvo dashboards, automatizações e bases consolidadas para tornar a informação mais confiável e acessível.
 
-## Áreas de interesse
+Estou direcionando minha carreira para oportunidades remotas em **Business Intelligence, Data Analytics e Inteligência Comercial**, com formação em Gestão de TI e Desenvolvimento de Software.
 
-- Análise de Dados e Business Intelligence
-- SQL, bancos de dados e modelagem
-- Desenvolvimento de Sistemas / Java Júnior
-- Análise de Sistemas e suporte a operações de TI
+## Competências
 
-## Stack
-
-| Área | Tecnologias |
+| Área | Ferramentas e conhecimentos |
 |---|---|
-| **BI & Analytics** | Power BI, DAX, Power Query, Excel |
-| **Dados** | SQL, MySQL, modelagem relacional e dimensional, ETL |
-| **Programação** | Python, Pandas, NumPy, Matplotlib, Java, orientação a objetos |
-| **Ferramentas** | Git, GitHub, MySQL Workbench, NetBeans |
-| **Documentação** | Markdown, requisitos, regras de negócio e documentação técnica |
+| Business Intelligence | Power BI, DAX, Power Query, KPIs, dashboards executivos |
+| Análise comercial | Excel, VBA, metas, indicadores de vendas, produtividade e análise de desempenho |
+| Banco de dados | SQL, MySQL, modelagem relacional e dimensional, Data Warehouse, ETL |
+| Análise de dados | Python, Pandas, NumPy, Matplotlib, EDA e qualidade de dados |
+| Versionamento e documentação | Git, GitHub, PBIP/PBIR/TMDL, regras de negócio, documentação técnica |
 
-## Projetos em destaque
+## Projetos selecionados
 
-### [Atlas Distribuidora Analytics](https://github.com/pedronascimento-data/atlas-distribuidora-analytics)
-Case **end-to-end de Dados e BI** com Python, qualidade de dados, EDA, MySQL, SQL analítico, ETL, Data Warehouse e um Power BI Project versionável em PBIP/TMDL/PBIR.
+### [Atlas Distribuidora Analytics](https://github.com/pedronascimento-data/atlas-distribuidora-analytics) — case principal de BI
 
-**Demonstra:** Python/Pandas, EDA, visualização de dados, SQL, MySQL, ETL, qualidade de dados, modelagem relacional e dimensional, KPIs, documentação e visão de negócio.
+Estudo de caso end-to-end de uma distribuidora fictícia: geração e validação de dados sintéticos, banco operacional MySQL, SQL analítico, ETL, Data Warehouse, EDA e projeto Power BI versionável com cinco páginas.
 
-### [StockFlow](https://github.com/pedronascimento-data/stockflow)
-Sistema de estoque e vendas desenvolvido como projeto integrador, com banco relacional MySQL, oito entidades de negócio, chaves estrangeiras e operações de consulta e manutenção de dados.
+**Evidências:** [Notebook de análise](https://github.com/pedronascimento-data/atlas-distribuidora-analytics/blob/main/notebooks/01_eda_atlas.ipynb) · [SQL analítico](https://github.com/pedronascimento-data/atlas-distribuidora-analytics/blob/main/sql/03_consultas_analiticas.sql) · [Medidas DAX](https://github.com/pedronascimento-data/atlas-distribuidora-analytics/blob/main/powerbi/medidas.dax) · [Projeto PBIP](https://github.com/pedronascimento-data/atlas-distribuidora-analytics/tree/main/powerbi/pbip)
 
-**Demonstra:** modelagem relacional, SQL, MySQL, regras de negócio e evolução planejada para aplicação Java.
+**Status:** pipeline e autoria do relatório versionados; validação visual no Power BI Desktop e apresentação executiva final pendentes.
 
-### [Atividades Java — NetBeans](https://github.com/pedronascimento-data/atividades-java-netbeans)
-Conjunto de exercícios práticos de orientação a objetos aplicados a cenários de viagens, folha de pagamento e cálculo de impostos.
+### [StockFlow](https://github.com/pedronascimento-data/stockflow) — SQL e modelagem de dados
 
-**Demonstra:** classes, abstração, herança, interfaces, polimorfismo, composição e coleções.
+Projeto integrador de gestão de estoque e vendas. A etapa de banco MySQL possui oito entidades, chaves primárias e estrangeiras, dados de teste e operações SQL.
 
-### [Dashboard Comercial Power BI](https://github.com/pedronascimento-data/dashboard-comercial-powerbi)
-Projeto de dashboard comercial em construção, destinado a consolidar indicadores de vendas e desempenho em Power BI.
+**Evidências:** [Script SQL](https://github.com/pedronascimento-data/stockflow/blob/main/database/StockFlow_Etapa3.sql) · [Documentação da modelagem](https://github.com/pedronascimento-data/stockflow/tree/main/docs/etapa-2)
 
-**Status:** em desenvolvimento.
+**Status:** banco relacional implementado; camada de aplicação Java planejada.
 
-## Atualmente aprofundando
+## Formação prática complementar
 
-**Power BI e DAX • SQL avançado • Modelagem de Dados • Python para análise • Java e POO • Git/GitHub**
+- [Atividades Java — NetBeans](https://github.com/pedronascimento-data/atividades-java-netbeans): sete projetos acadêmicos de orientação a objetos, regras de negócio, interfaces Swing e testes.
+- [UX/UI — SENAC](https://github.com/pedronascimento-data/pedronascimento-data/tree/main/senac/ux-ui): pesquisa, wireframes e protótipos de interface.
+- [Dashboard Comercial — Power BI](https://github.com/pedronascimento-data/dashboard-comercial-powerbi): projeto demonstrativo em evolução.
 
 ## Contato
 
-- **LinkedIn:** https://www.linkedin.com/in/pedro-sousa-nascimento/
-- **E-mail:** opedronascimento@outlook.com
+[LinkedIn — Pedro Henrique Nascimento](https://www.linkedin.com/in/pedrohenriquesn/) · Vitória da Conquista, BA, Brasil
+
+Disponível para conversar sobre oportunidades remotas e projetos de dados, BI e inteligência comercial.
 
 ---
 
-> Este GitHub é atualizado continuamente com projetos de estudo e portfólio, priorizando documentação clara, contexto de negócio e aplicação prática das tecnologias.
+Os cases públicos utilizam dados de estudo ou sintéticos; rotinas e informações internas de empresas não integram esta vitrine.
