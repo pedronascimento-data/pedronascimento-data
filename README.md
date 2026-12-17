@@ -1,4 +1,4 @@
-# Pedro Nascimento
+# Pedro Henrique Nascimento
 
 **Analista de BI e Inteligência Comercial | Power BI • SQL • DAX • Excel VBA**
 
